@@ -48,7 +48,7 @@ nav ul li a.active {
 }
 
 .hero {
-    background-image: url("../assets/img/cabecera.jpg");
+    background-image: url("/assets/img/cabecera.jpg");
     background-position: right center;
     height: 350px;
     display: flex;
